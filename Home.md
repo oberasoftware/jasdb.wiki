@@ -36,15 +36,6 @@ For details about using the API's look at the following detail pages:
 ## Maven
 If you are interested in using JasDB from your Java code, either by using the JasDB Java Rest or Local Client, all artefacts from 1.0 and above are available in **Maven Central**.
 
-For older version below namely 0.8 and below use the following repository:
-```
-<repository>
-  <id>renarj-release</id>
-  <name>Internal release repository</name>
-  <url>https://raw.github.com/oberasoftware/jasdb_release/mvn-repo</url>
-</repository>
-```
-
 If you want to use the REST client for JasDB add the following dependency to your pom file:
 ```
 <dependency>
@@ -61,4 +52,14 @@ When you want to run JasDB inside your application without using REST the follow
    <artifactId>jasdb_localservice</artifactId>
    <version>1.0</version>
 </dependency>
+```
+
+
+For older version below namely 0.8 and below use the following repository:
+```
+<repository>
+  <id>renarj-release</id>
+  <name>Internal release repository</name>
+  <url>https://raw.github.com/oberasoftware/jasdb_release/mvn-repo</url>
+</repository>
 ```
