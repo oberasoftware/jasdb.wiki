@@ -18,7 +18,6 @@ We have the following configuration and installation details available:
 * [[Securing DB with OAuth]]
 * [[Using JasDB on Android devices]]
 * [[Configuring REST Service]]
-* [[Configuring kernel modules]]
 * [[Running inside Java process]]
 * [[Using In memory indexes and storage]]
 
