@@ -49,7 +49,6 @@ Use the following command inside your JasDB installation folder to stop JasDB
 After the installation there are some options to customise your JasDB installation, look at the following topics for more information:
 
 * [[Configuring REST Service]]
-* [[Configuring kernel modules]]
 * [[JasDB User Security]]
 
 # Start using JasDB #
