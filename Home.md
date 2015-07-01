@@ -27,6 +27,7 @@ We have the following configuration and installation details available:
 ## API Usage
 For details about using the API's look at the following detail pages:
 
+* [[Object Entity Mapping API]]
 * [[JasDB Definitions]]
 * [[REST service]]
 * [[Java Client API]]
