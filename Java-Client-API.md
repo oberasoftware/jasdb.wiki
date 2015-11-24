@@ -1,7 +1,7 @@
 # Java Client API
 
 JasDB has a number of API’s available that use different transport mechanisms to send your data to JasDB. The API, regardless of which transport protocol is used, is always the same. For a full oversight of the JasDB API have a look at the Javadocs:
-[JasDB Javadoc](http://oberasoftware.github.io/jasdb/apidocs/)
+[JasDB Javadoc](http://www.oberasoftware.com/api/)
 
 The samples on this page are based on using a LocalDBSession, in case of Android check [[Using JasDB on Android devices]] or REST check [[REST service]] for information on starting a session.
 
@@ -163,6 +163,6 @@ bag.ensureIndex(new CompositeIndexField(new IndexField("age", new LongKeyType())
 <dependency>
    <groupId>nl.renarj</groupId>
    <artifactId>jasdb_localservice</artifactId>
-   <version>1.0</version>
+   <version>1.1.2</version>
 </dependency>
 ```
