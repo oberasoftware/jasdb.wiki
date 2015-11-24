@@ -41,7 +41,7 @@ If you want to use the REST client for JasDB add the following dependency to you
 <dependency>
    <groupId>com.oberasoftware</groupId>
    <artifactId>jasdb_restconnector</artifactId>
-   <version>1.0</version>
+   <version>1.1.2</version>
 </dependency>
 ```
 
@@ -50,7 +50,7 @@ When you want to run JasDB inside your application without using REST the follow
 <dependency>
    <groupId>com.oberasoftware</groupId>
    <artifactId>jasdb_localservice</artifactId>
-   <version>1.0</version>
+   <version>1.1.2</version>
 </dependency>
 ```
 
