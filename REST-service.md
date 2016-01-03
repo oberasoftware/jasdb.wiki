@@ -61,19 +61,27 @@ The JasDB Rest webservice has a multitude of query options through the rest webs
 
 **Equals field / Value query**
 
-```/Bags(wikidata)/Entities(myfield=myvalue)```
+```
+/Bags(wikidata)/Entities(myfield=myvalue)
+```
 
 **AND Operation (,)**
 
-```/Bags(wikidata)/Entities(field1=val,field2=val)```
+```
+/Bags(wikidata)/Entities(field1=val,field2=val)
+```
 
 **OR Operation (|)**
 
-```/Bags(wikidata)/Entities(field1=val1 | field1=val2)```
+```
+/Bags(wikidata)/Entities(field1=val1 | field1=val2)
+```
 
 **NOT Equals Operation**
 
-```/Bags(wikidata)/Entities(field1!=val1)```
+```
+/Bags(wikidata)/Entities(field1!=val1)
+```
 
 ### Creating Bags
 
@@ -88,7 +96,10 @@ curl -H "Content-Type: application/json"
 
 In order to create new entities using the REST webservice, a simple HTTP POST within the body of a valid JSON document will suffice.
 
-```POST http://localhost:7050/Bags(wikidata)/Entities```
+```
+POST http://localhost:7050/Bags(wikidata)/Entities
+```
+
 The following json document for example can be posted:
 
 ```
